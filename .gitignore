@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Node.js dependencies & builds
+node_modules/
+dist/
+build/
+*.log
+
+# Environment & IDE
+.env
+.venv/
+venv/
+ENV/
+.vscode/
+.idea/
+*.swp
